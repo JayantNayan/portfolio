@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfile Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/5d223a1d6c.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://kit.fontawesome.com/5d223a1d6c.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <img src="./image/logo.png" alt="" />
+          </div>
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#servies">Servies</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="headerContent">
+
+        
+        <div class="header-text">
+          <ul class="dynamic-texts">
+            
+            <li><span>Front-end Developer</span></li>
+            
+            <li><span>Workpress Developer</span></li>
+            <li><span>Graphic Designer</span></li>
+          </ul>
+
+          <h1>
+            I'm <span>Jayant</span><br />
+            Nayan
+          </h1>
+        </div>
+        <!-- <div class="header-image">
+    <div class="hexagon">
+      <img src="./image/jayantimage.png" alt="profile">
+    </div> -->
+  </div>
+
+
+        </div>
+      </div>
+    </div>
+    <!-- ------------------About----------------------->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about col-1">
+            <img src="./image/jayantimage.png" alt="" />
+          </div>
+          <div class="about col-2">
+            <h1 class="sub-title">About me</h1>
+             <p>
+            I have a strong command of HTML, CSS, and JavaScript, and I enjoy
+            building responsive and user-friendly web applications. I also have
+            working knowledge of WordPress and understand how to use plugins
+            like WooCommerce to create dynamic websites. Additionally, I am
+            familiar with version control tools like Git and GitHub. Currently,
+            I am working as a Graphic Designer at Subharti University (IPR
+            Department) for the past 6 months, where I design creative assets,
+            assist in IPR filing, and maintain important data records. Apart
+            from development, I have a good understanding of design. I create
+            posters, flyers, and short videos, which allows me to combine
+            creativity with technical skills to build visually appealing digital
+            experiences. I am passionate about learning and continuously
+            improving my skills. I am currently looking for an opportunity to
+            start my career in web development and grow as a developer.
+          </p>
+
+            <div class="tab-title">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('eduction')">Eduction</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li><span>Front-end Developer</span><br />HTML, CSS, JavaScript</li>
+                <li><span>Wordpress Developer</span><br />Web developer</li>
+                <li><span>WooCommerce </span> <br />WP Forms </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li><span>2024 Current</span><br />Desiging web interface</li>
+                <li><span>2023</span><br />Intership at IT departmaent</li>
+                
+                <li><span>Sept-2025 to Current</span><br />Graphic designer @subharti</li>
+                             </ul>
+            </div>
+
+            <div class="tab-contents" id="eduction">
+              <ul>
+                <li><span>2019</span><br />12th</li>
+                <li><span>2021-2025</span><br />B.Tech from SITE Meerut</li>
+                <li>
+                  <span>Web-development </span> <br />Coding Ninja
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-----------------------------------Skill----------------->
+    <section id="skills">
+        <div class="heading-content">
+          <i class="fa-solid fa-computer"></i>
+          <p>Skills</p>
+        </div>
+        <div class="skill-content">
+          <div class="java skill-box">
+            <div class="layerS"><p>Java</p></div>
+          </div>
+          <div class="html skill-box">
+            <div class="html skill-box">
+              <div class="layerS"><p>html</p></div>
+            </div>
+          </div>
+          <div class="css skill-box">
+            <div class="layerS"><p>css</p></div>
+          </div>
+          <div class="javascript skill-box">
+            <div class="layerS"><p>javascript</p></div>
+          </div>
+          <div class="reactjs skill-box">
+            <div class="layerS"><p>WordPress</p></div>
+          </div>
+          <div class="cenva skill-box">
+            <div class="layerS"><p>Cenva</p></div>
+          </div>
+          <div class="blender skill-box">
+            <div class="layerS"><p>Git GitHub</p></div>
+          </div>
+        </div>
+      </section>
+
+    <!-----------------------------------expercince----------------->
+
+    <section class="expercince" id="experience">
+        <div class="heading-content">
+          <i class="fa-solid fa-computer"></i>
+          <p>Work Experience</p>
+        </div>
+        <div class="expercince-content">
+          <div class="expercince1">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/logo.png" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>ASP.NET Intern (Paid)</h2>
+                <h3>Subharti University</h3>
+                <p>June 2023 - July 2023</p>
+              </div>
+            </div>
+            <p>
+              Completed an internship during my second year where I worked on
+              ASP.NET technology. Developed and designed multiple web pages,
+              gaining hands-on experience in both frontend and backend
+              development. Improved my understanding of UI design, project
+              structure, and real-world development practices.
+            </p>
+          </div>
+          <div class="expercince1">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/subhartti.png" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>React Developer Intern</h2>
+                <h3>EnterpriseOnDemand.ai</h3>
+                <p>1 Month Internship (Paid)</p>
+              </div>
+            </div>
+            <p>
+              Completed a one-month paid internship as a React Developer at a
+              startup, EnterpriseOnDemand.ai, during my 7th semester. Worked on
+              building and improving web applications using React.js, focusing
+              on creating responsive and user-friendly interfaces. Gained
+              hands-on experience in modern frontend development and working in
+              a fast-paced startup environment.
+            </p>
+          </div>
+
+          <div class="expercince1">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/subhartti.png" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>Graphic Designer</h2>
+                <h3>Subharti University</h3>
+                <p>September 2025 - Present</p>
+              </div>
+            </div>
+            <p>
+              Currently working as a Web Developer at Subharti University.
+              Responsible for developing and maintaining web pages, improving
+              user interface, and building responsive and user-friendly web
+              applications. Working with modern web technologies to enhance
+              performance and user experience.
+            </p>
+          </div>
+
+          <div class="skill-diver">
+            <div class="airo-plane">
+              <i class="fa-solid fa-jet-fighter"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-----------------------------------Education----------------->
+
+      <section id="education">
+        <div class="heading-content">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <p>Education</p>
+        </div>
+
+        <div class="expercince-content education">
+          <div class="expercince1">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/subhartti.png" alt="Logo" />
+              </div>
+              <div class="ex-content">
+               <h2>B.Tech in Computer Science (CGPA: 8.6)</h2>
+<h3>Subharti Institute of Technology & Engineering, Meerut</h3>
+<p>2021 – 2025</p>
+
+              </div>
+            </div>
+            <p>
+  Completed my Bachelor's degree in Computer Science with a strong academic record. 
+  Gained knowledge in web development, programming, and core computer science subjects. 
+  Developed practical skills through academic projects and hands-on learning.
+</p>
+
+          </div>
+          <div class="expercince1 education">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/ninjasicon.png" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>Web Development Course</h2>
+<h3>Coding Ninjas</h3>
+<p>Ongoing</p>
+              </div>
+            </div>
+            <p>
+             Currently pursuing a Web Development course from Coding Ninjas, where I am enhancing my skills in HTML, CSS, and JavaScript. 
+  Gaining hands-on experience in building responsive and interactive web applications, along with a strong understanding of modern development practices.
+</p>
+
+          </div>
+
+          <div class="expercince1 education">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/bihar.jpeg" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>Higher Secondary (12th) – 77%</h2>
+<h3>Bihar School Examination Board</h3>
+<p>2021</p>
+              </div>
+            </div>
+            <p>
+              Completed Higher Secondary education with 77% from Bihar Board. 
+  Built a strong academic foundation and developed discipline and consistency in studies.
+
+            </p>
+          </div>
+          <div class="expercince1">
+            <div class="experince-heading">
+              <div class="ex-logo">
+                <img src="./image/bihar.jpeg" alt="Logo" />
+              </div>
+              <div class="ex-content">
+                <h2>Secondary (10th) – 78%</h2>
+<h3>Bihar School Examination Board</h3>
+<p>2019</p>
+
+              </div>
+            </div>
+            <p>
+              <p>
+  Completed Secondary education with 78% from Bihar School Examination Board, 
+  building a strong academic foundation.
+</p>
+
+            </p>
+          </div>
+
+          <div class="skill-diver">
+            <div class="airo-plane">
+              <i class="fa-solid fa-car car"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+    <!------------------------------Portofolio----------------------->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title"><span><i class="fa-brands fa-css3"></i></span> HTML CSS Project </h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="./image/coffeeCafe.png" alt="" />
+            <div class="layer">
+              <h3>Coffee cafe Website</h3>
+              <p>
+                This website will be created in the front part is HTML, CSS,
+                JavaScript only UI/UX degin with the help of internet This
+                website be fully responsible for any drive like phone tablet and
+                desktop.
+              </p>
+              <a href="https://jayant60.github.io/Coffee_Cafe/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="./image/HRX_Clone.png" alt="" />
+            <div class="layer">
+              <h3>HRX Website Clone</h3>
+              <p>
+                This website will be created in the front part is HTML, CSS,
+                JavaScript only UI/UX degin with the help of internet This
+                website be fully responsible for any drive like phone tablet and
+                desktop.
+              </p>
+              <a href="https://hrxclonewebcode.netlify.app/"
+                ><i class="fas fa-external-link-alt" target="_blank"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="./image/kirani.png" alt="" />
+            <div class="layer">
+              <h3>Online Shopping App</h3>
+              <p>
+                This website will be created in the front part is HTML, CSS,
+                JavaScript only UI/UX degin with the help of internet This
+                website be fully responsible for any drive like phone tablet and
+                desktop.
+              </p>
+              <a href="https://kiraniwebcode.netlify.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <h1 class="sub-title react-title"><span><i class="fa-brands fa-js"></i></span> My JavaScript Project</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="./image/paradise.png" alt="" />
+            <div class="layer">
+              <h3>Destination Paradise</h3>
+              <p>
+                A fully responsive and interactive website for "Destination Paradise", a fictional travel agency, using HTML, CSS (Bootstrap), and JavaScript. The website will showcase travel packages and include interactive elements like a carousel, a booking form, and a dynamic package display based on user input.
+              </p>
+              <a href="https://jayantnayan.github.io/paraside/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="./image/menuApp.png" alt="" />
+            <div class="layer">
+              <h3>Restaurant Menu Application
+</h3>
+              <p>
+                A responsive Restaurant web application with a Bootstrap-integrated navbar for navigation, search functionality, and filter buttons for categorizing and searching menu items.
+
+
+              </p>
+              <a href="https://jayantnayan.github.io/menu-app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="./image/wheatherapp.png" alt="" />
+            <div class="layer">
+              <h3>Weather Application
+</h3>
+              <p>
+offering dynamic city-specific weather data with enhanced visuals, seamless interactions, and responsive design.
+              </p>
+              <a href="https://jayantnayan.github.io/wheather-app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#" class="btn">See more</a>
+      </div>
+    </div>
+
+    <!-----------------------------------sercise----------------->
+    <div id="servies">
+      <div class="container">
+        <h1 class="sub-title">My servies</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-brands fa-connectdevelop"></i>
+            <h2>Web Developer</h2>
+            <p>
+              Experienced web developer specializing in frontend technologies
+              including HTML, CSS, and JavaScript. Proficient in building
+              responsive and user-friendly interfaces. Skilled in React for
+              creating dynamic and interactive web applications. Passionate
+              about creating engaging user experiences through clean and
+              efficient code.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-wordpress"></i>            <h2>WorkPress Developer</h2>
+            <p>
+  I have a strong understanding of WordPress and can create dynamic and user-friendly websites using its powerful features and plugins. 
+  I am familiar with tools like WooCommerce for building functional and scalable websites. 
+  My approach focuses on creating responsive, easy-to-manage, and visually appealing websites that meet user needs. 
+  I also ensure proper structure, performance, and usability while working on WordPress-based projects.
+</p>
+
+            <a href="">Learn more</a>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-cannabis"></i>
+            <h2>Graphic Desiger</h2>
+    <p>
+  I specialize in designing visually engaging posters, flyers, and digital assets that effectively communicate ideas and messages. 
+  My approach focuses on combining creativity with clarity, ensuring that each design is not only attractive but also meaningful and impactful. 
+  I pay attention to details such as color, typography, and layout to create designs that enhance user engagement and deliver a strong visual experience.
+</p>
+
+
+            <a href="#">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!------------------------------contact------------------->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h2 class="sub-title">Contact Me</h2>
+            <p><i class="fa-regular fa-envelope"></i>jayantnayan3@gmail.com</p>
+            <p><i class="fa-solid fa-phone-volume"></i>+91 7808528862</p>
+            <p><i class="fa-brands fa-whatsapp"></i>+91 7324027964</p>
+            <div class="social-icons">
+              <a
+                href="https://www.linkedin.com/in/jayant-nayan-ba6760262?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
+                target="_blank"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              
+              <a
+                href="https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://github.com/JayantNayan" target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+            </div>
+            <a href="resume.png" download class="btn btn2">See Resume</a>
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input
+                type="text"
+                name="Name"
+                placeholder="Your Name"
+                required
+                id=""
+              />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                id=""
+                cols="30"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="copy-right">
+        <p>copy-right @ Jayant Nayan Made❤️ by Web-Code</p>
+      </div>
+    </div>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+      function closemenu() {
+        sidemeu.style.right = "-200px";
+      }
+    </script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbxaId3RsBUkfv2-coRHZ5BDnDEwgmBT4Mu6ySYPkVlmixUcNlumluSm5NXxdDZNj-xykA/exec";
+      const form = document.forms["submit-to-google-sheet"];
+
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message sent sucessfully";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
